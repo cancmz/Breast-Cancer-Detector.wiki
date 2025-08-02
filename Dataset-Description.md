@@ -86,3 +86,5 @@ radius_mean, texture_mean, perimeter_mean, area_mean, smoothness_mean,
 compactness_mean, concavity_mean, concave points_mean, symmetry_mean, fractal_dimension_mean,
 radius_se, texture_se, ..., fractal_dimension_se,
 radius_worst, ..., fractal_dimension_worst
+
+Next: [Model →](./Model)
