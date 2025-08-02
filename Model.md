@@ -70,3 +70,5 @@ The model is saved in `.pth` format to be reused later in the GUI:
 torch.save(model.state_dict(), os.path.join("model", "model.pth"))
 ```
 This file is then loaded in the GUI for inference from `.txt` input files.
+
+Next: [GUI Application →](./GUI-Application)
