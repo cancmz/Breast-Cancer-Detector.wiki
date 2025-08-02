@@ -27,10 +27,4 @@ The system includes a **Tkinter-based GUI**, allowing users to upload a visual r
 | Data Source      | Breast Cancer Wisconsin (Diagnostic) Dataset |
 | Preprocessing    | Scikit-learn (Scaler)  |
 
----
-
-## Sample Interface
-
-
-
 Next: [Dataset Description →](./Dataset-Description)
