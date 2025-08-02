@@ -85,7 +85,5 @@ If metadata is missing, the app defaults to "Not Found" for display.
 - `joblib`
 - `tkinterDnD2` (optional, for drag & drop)
 
----
-
 Next: [Future Work →](./Future-Work)
 
