@@ -1,5 +1,3 @@
-# Dataset
-
 ## Data Source
 
 The dataset used in this project is the **Breast Cancer Wisconsin (Diagnostic) Dataset**, available from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)).
